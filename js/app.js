@@ -1,5 +1,4 @@
-const URL_BASE_AWARDSPACE = "http://vivero.atwebpages.com/api";
-
+const URL_BASE_AWARDSPACE = "https://vivero.atwebpages.com/api";
 const API_URL = URL_BASE_AWARDSPACE;
 const form = document.getElementById("form-planta");
 const tabla = document.getElementById("tabla-plantas");
